@@ -1,7 +1,7 @@
 # Examen 4
 
-**Universidad Simón Bolívar**
-**Departamento de Computación y Tecnología de la Información**
+**Universidad Simón Bolívar.**
+**Departamento de Computación y Tecnología de la Información.**
 **Asignatura: Lenguajes de Programación I - CI3641**
 
 **Autor:**
