@@ -18,56 +18,42 @@ Cada carpeta tiene su readme renombrado por el ejercicio correspondiente que inc
 
 El proyecto está organizado de la siguiente manera:
 
-``` txt
+```txt
 CI3641-E4
-├── P1/                 # Ejercicio 1: Cálculo de Direcciones
-│   ├── P1.md           # Resolución matemática y teórica
-│   └── P1.py           # Script de verificación
-├── P2/                 # Ejercicio 2: Simulador de Tipos de Datos
-│   ├── P2.md           # Documentación y trazas de ejecución
-│   └── P2.py           # Script de verificación
-├── P3/                 # Ejercicio 3: Simulador de Tipos de Datos
-│   ├── P3.md           # Documentación y trazas de ejecución
-│   └── P3.py           # Script de verificación
-├── P4/                 # Ejercicio 4: Simulador de Tipos de Datos
-│   ├── P4.md           # Documentación y trazas de ejecución
-│   └── P4.py           # Script de verificación
-├── P5/                 # Ejercicio 5: Simulador de Tipos de Datos
-│   ├── P5.md           # Documentación y trazas de ejecución
-│   └── P5.py           # Script de verificación
+├── P1/                 # Ejercicio 1: Asociacion de metodos y herencia
+│   └── P1.md           # Resolución matemática y teórica.
+├── P2/                 # Ejercicio 2: Pasaje de parametros
+│   └── P2.md           # Resolución matemática y teórica.
+├── P3/                 # Ejercicio 3: Orden de evaluacion e infinitud
+│   └── P3.md           # Resolución matemática y teórica.
+├── P4/                 # Ejercicio 4: Fold sobre arboles
+│   └── P4.md           # Resolución matemática y teórica.
+├── P5/                 # Ejercicio 5: Gramaticas
+│   └── P5.md           # Resolución matemática y teórica.
 ├── examen_4.pdf        # Enunciado
 └── README.MD           # Este archivo
 ```
 
 ### Acceso a las Soluciones
 
-Haga clic en los enlaces de la columna "Documentación" para ver la explicación detallada y teórica, o navegue al código fuente directamente.
+Haga clic en los enlaces de la columna "Resolución" para ver la explicación detallada teórica del ejercicio, o navegue al código fuente directamente.
 
 #### Ejercicio 1
 
-- **Documentación:** [Leer P1.md](./P1/P1.md)
-- **Código:** [Ver P1.py](./P1/P1.py)
+- **Resolución:** [Leer P1.md](./P1/P1.md)
 
 #### Ejercicio 2
 
-- **Documentación:** [Leer P2.md](./P2/P2.md)
-- **Código:** [Ver P2.py](./P2/P2.py)
+- **Resolución:** [Leer P2.md](./P2/P2.md)
 
 #### Ejercicio 3
 
-- **Documentación:** [Leer P3.md](./P3/P3.md)
-- **Código:** [Ver P3.py](./P3/P3.py)
+- **Resolución:** [Leer P3.md](./P3/P3.md)
 
 #### Ejercicio 4
 
-- **Documentación:** [Leer P4.md](./P4/P4.md)
-- **Código:** [Ver P4.py](./P4/P4.py)
+- **Resolución:** [Leer P4.md](./P4/P4.md)
 
 #### Ejercicio 5
 
-- **Documentación:** [Leer P5.md](./P5/P5.md)
-- **Código:** [Ver P5.py](./P5/P5.py)
-
-### Requisitos Globales
-
-Para ejecutar los scripts y las pruebas de este repositorio:
+- **Resolución:** [Leer P5.md](./P5/P5.md)
